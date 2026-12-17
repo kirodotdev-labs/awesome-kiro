@@ -51,6 +51,7 @@ Kiro brings structure to AI coding with spec-driven development, in the IDE and 
 - [Kiro CLI Multi-Agent Development](https://github.com/aws-samples/sample-kiro-cli-multiagent-development) - Five-agent development workflow demonstrating multi-agent patterns for Kiro CLI.
 - [kiro-team](https://github.com/requix/kiro-team) - Multi-agent orchestration patterns for Kiro CLI using worktree isolation.
 - [ralph-orchestrator](https://github.com/mikeyobrien/ralph-orchestrator) - Rust-based multi-agent orchestrator supporting Kiro CLI and other agent backends.
+- [Agent Board](https://github.com/ggaryaman12/agent-board) - Animated isometric office that shows Kiro CLI agents (and Claude Code, Codex) working, idle or out of usage, for watching a multi-agent team at a glance. MIT as of 2026-12-17
 
 ## Skills, Steering and Hooks
 
