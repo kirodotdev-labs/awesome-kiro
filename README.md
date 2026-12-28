@@ -66,6 +66,7 @@ Kiro brings structure to AI coding with spec-driven development, in the IDE and 
 - [PCS Kiro Agent](https://github.com/aws-samples/sample-pcs-kiro-agent) - Kiro CLI agent for creating and managing AWS Parallel Computing Service clusters.
 - [Spec-Driven Presentation Maker](https://github.com/aws-samples/sample-spec-driven-presentation-maker) - Four-layer architecture for generating presentations from Kiro skill to web app.
 - [Target Identification Agent](https://github.com/aws-samples/sample-target-identification-agent-using-kiro) - Pharma drug-discovery platform using Kiro specs and Strands SDK.
+- [Kiro Language Pack](https://github.com/polang233/kiro-language-pack) - Localizes Kiro IDE in Simplified Chinese, Traditional Chinese, Japanese, and Korean, with optional patches for the chat panel and model picker. MIT as of 2026-12-28.
 
 ## Community
 
