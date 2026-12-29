@@ -44,6 +44,7 @@ Kiro brings structure to AI coding with spec-driven development, in the IDE and 
 - [Kiro Settings Manager](https://github.com/staneslevski/Kiro-Settings-Manager) - Python CLI for managing Kiro configuration bundles of skills, steering, and hooks.
 - [PARK](https://github.com/13shivam/park) - Electron app for running multiple Kiro CLI sessions in parallel.
 - [setup-kiro-action](https://github.com/clouatre-labs/setup-kiro-action) - GitHub Action to install and cache Kiro CLI in CI/CD pipelines.
+- [Bonesmith](https://github.com/skryfon-org/bonesmith) - CLI that scaffolds React 19 apps and component libraries with Kiro steering files, agents, and MCP servers matched to the chosen stack. MIT license as of 2026-12-29.
 
 ## Agent Orchestration
 
